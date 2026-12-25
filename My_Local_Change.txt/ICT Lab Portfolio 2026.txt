@@ -1,0 +1,7 @@
+ICT Lab Portfolio 2026
+
+This file was created locally on my laptop
+after cloning my GitHub repository.
+
+This demonstrates my understanding of
+local repository modifications.
